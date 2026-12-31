@@ -2,7 +2,7 @@
 
 A two-player Tic-Tac-Toe game made with Python and Tkinter. I built it to practice GUI programming.
 
-![Game screenshot](assets/Preview.png)
+![Game screenshot](assests/Preview.png)
 
 ## What it does
 
