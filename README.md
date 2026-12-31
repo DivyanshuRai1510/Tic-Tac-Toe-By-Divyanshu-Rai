@@ -15,7 +15,7 @@ You need Python installed. Tkinter comes with most Python installs, so there's u
 ```
 git clone https://github.com/your-username/tic-tac-toe.git
 cd tic-tac-toe
-python main.py
+python tic tac toe.py
 ```
 
 ## How to play
@@ -29,5 +29,3 @@ X always goes first. Click an empty square to place your mark, and the turns alt
 - messagebox, for the end-of-round popups
 
 ---
-
-Made by Divyanshu Rai
