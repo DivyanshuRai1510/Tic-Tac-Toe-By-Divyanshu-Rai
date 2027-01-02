@@ -13,7 +13,7 @@ Two players take turns on a 3x3 board, one playing X and the other O. After ever
 You need Python installed. Tkinter comes with most Python installs, so there's usually nothing else to set up.
 
 ```
-git clone https://github.com/your-username/tic-tac-toe.git
+git clone https://github.com/DivyanshuRai1510/tic-tac-toe.git
 cd tic-tac-toe
 python tic tac toe.py
 ```
